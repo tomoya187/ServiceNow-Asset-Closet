@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="image_url" label="Image URL" language="en" table="x_1593343_it_asset_assets">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>image_url</element>
+            <help/>
+            <hint/>
+            <label>Image URL</label>
+            <language>en</language>
+            <name>x_1593343_it_asset_assets</name>
+            <plural>Image URLs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 15:51:39</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Image URL</sys_name>
+            <sys_package display_value="It Asset Tra" source="x_1593343_it_asset">8930f8ad839132107b3c92d6feaad32a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="It Asset Tra">8930f8ad839132107b3c92d6feaad32a</sys_scope>
+            <sys_update_name>sys_documentation_x_1593343_it_asset_assets_image_url_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 15:51:39</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:ec862650-ff37-477a-8548-a6eafbc22f4e",
+  "metadata": {
+    "timestamp": "2025-11-18T16:16:46.173Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1593343-it-asset-tra",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1593343-it-asset-tra@1.0.0?sys_scope_id=8930f8ad839132107b3c92d6feaad32a",
+      "description": "[BUILD AGENT GENERATED]:  Physical asset tracking application for IT closets with QR scanning, search functionality, and inventory management features",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1593343-it-asset-tra@1.0.0?sys_scope_id=8930f8ad839132107b3c92d6feaad32a"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1593343-it-asset-tra@1.0.0?sys_scope_id=8930f8ad839132107b3c92d6feaad32a"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1593343_it_asset/x-1593343-it-asset-tra/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 15:51:39</sys_created_on>
+        <sys_id>4bfd1d022f154e48b97fff3ed66fa5fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1593343_it_asset/x-1593343-it-asset-tra/1.0.0/bom.json</sys_name>
+        <sys_package display_value="It Asset Tra" source="x_1593343_it_asset">8930f8ad839132107b3c92d6feaad32a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="It Asset Tra">8930f8ad839132107b3c92d6feaad32a</sys_scope>
+        <sys_update_name>sys_module_4bfd1d022f154e48b97fff3ed66fa5fd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 15:51:39</sys_updated_on>
+    </sys_module>
+</record_update>

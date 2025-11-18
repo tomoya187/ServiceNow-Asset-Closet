@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="439238e183d132107b3c92d6feaad393" label="IT Assets" max_length="40" name="x_1593343_it_asset_assets" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Asset ID" mandatory="true" max_length="50" name="asset_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Category" max_length="50" name="category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="9" value="other"/>
+                <element inactive_on_update="false" label="Desktop" sequence="1" value="desktop"/>
+                <element inactive_on_update="false" label="Cable" sequence="5" value="cable"/>
+                <element inactive_on_update="false" label="Monitor" sequence="2" value="monitor"/>
+                <element inactive_on_update="false" label="Adapter" sequence="6" value="adapter"/>
+                <element inactive_on_update="false" label="Keyboard" sequence="3" value="keyboard"/>
+                <element inactive_on_update="false" label="Phone" sequence="7" value="phone"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+                <element inactive_on_update="false" label="Mouse" sequence="4" value="mouse"/>
+                <element inactive_on_update="false" label="Tablet" sequence="8" value="tablet"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Image URL" max_length="255" name="image_url" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="0" label="Current Quantity" max_length="10" name="quantity" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="500" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="1000" name="notes" type="string"/>
+    </element>
+</database>
